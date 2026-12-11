@@ -1,10 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/NanoHtz/Assets/main/data/banner.svg" alt="Philosophers banner">
-</p>
-
-<!-- ===================== BADGES (ajusta/borra los que no apliquen) ===================== -->
-
+  <img src="https://raw.githubusercontent.com/NanoHtz/Assets/main/data/banner.svg" alt="Data Analysis with Python banner">
 </p>
 
 <h1 align="center">Data Analysis with Python 2024–2025 — University of Helsinki</h1>
@@ -16,12 +12,14 @@
 - [Resumen](#resumen)
 - [Objetivos y Temario](#objetivos-y-temario)
 - [Explicaciones](#explicaciones)
+- [Proyecto final](#proyecto-final)
 
 ---
 
 ## Resumen
-- **Qué**: *noteboos* y scripts que siguen el curso **Data Analysis with Python (2024–2025)** de la Univ. de Helsinki.
-- **Para qué**: Practicar un flujo completo de análisis de datos (ingestión → limpieza → EDA → visualización → modelos intro de *ML*).
+- **Qué**: *notebooks* y scripts que siguen el curso **Data Analysis with Python (2024–2025)** de la Univ. de Helsinki.
+- **Para qué**: Practicar un flujo completo de análisis de datos (ingestión → limpieza → EDA → visualización → modelos introductorios de *ML*).
+
 ---
 
 ## Objetivos y Temario
@@ -31,6 +29,8 @@
   3. Crear **visualizaciones** claras con **Matplotlib**.
   4. Aplicar **estadística básica** y modelos introductorios con **scikit-learn**.
   5. Documentar procesos y resultados de forma reproducible en *notebooks*.
+
+---
 
 ## Explicaciones
 
@@ -133,5 +133,3 @@
    - Regresión: **MAE**, **RMSE**, **R²**.
    - Clasificación: **Accuracy**, **Precision/Recall/F1**, **ROC-AUC** (+ matriz de confusión).
 8. **Reporte**: tablas de métricas, gráficas exportadas y conclusiones.
-
-
